@@ -1,0 +1,12 @@
+{
+  "name": "chat-logger",
+  "version": "0.1.0",
+  "description": "A plugin template that logs chat messages to the console.",
+  "entry": "./src/index.ts",
+  "requires": {
+    "engine": ">=1.0.0"
+  },
+  "provides": [
+    "chat-logger"
+  ]
+}
