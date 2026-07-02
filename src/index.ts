@@ -4,7 +4,7 @@ import { listener, Events } from "@engine/systems/events";
 const Plugin: GamePlugin = {
     async register(_engine: EngineAPI, manifest: PluginManifest) {
         listener.on(Events.PLAYER_CHAT, ({ player, message, mapName }: {
-            player: any;
+            player: PlayerData;
             message: string;
             mapName: string;
         }) => { log.info(`[${manifest.name}] ${player.username} @ ${mapName}: ${message}`); });
